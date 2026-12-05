@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReadHub - Online Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <h2>ReadHub Library</h2>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="#login" class="login-btn">Login</a>
+    </header>
+
+    <section class="search-section">
+    <h2>Find Your Favourite Book</h2>
+
+    <input type="text" id="searchInput"
+           placeholder="Search books...">
+
+    <button type="button" onclick="searchBooks()">
+        Search
+    </button>
+    </section>
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Welcome to ReadHub Library</h1>
+
+        <p>
+            Discover thousands of books and explore
+            a world of knowledge.
+        </p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search your favourite books...">
+            <button>Search</button>
+        </div>
+
+        <a href="#books" class="explore-btn">Explore Books</a>
+        <section class="categories">
+    <h2>Book Categories</h2>
+
+    <div class="category-container">
+
+        <div class="category-card">
+            <h3>Programming</h3>
+            <p>Python, Java, C++</p>
+        </div>
+
+        <div class="category-card">
+            <h3>Web Technology</h3>
+            <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="category-card">
+            <h3>Database</h3>
+            <p>SQL, DBMS, MongoDB</p>
+        </div>
+
+        <div class="category-card">
+            <h3>Computer Science</h3>
+            <p>AI, Networking, Security</p>
+        </div>
+
+    </div>
+</section>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Our Library</h2>
+
+        <p>
+            ReadHub Library is an online platform that helps
+            students and readers discover books easily.
+            Our goal is to make reading simple, accessible
+            and enjoyable for everyone.
+        </p>
+    </section>
+
+    <!-- Books Section -->
+    <section id="books" class="books">
+        <h2>Popular Books</h2>
+
+        <div class="book-container">
+
+            <div class="book-container">
+
+    <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/title/Python%20Programming-M.jpg"
+             alt="Python Book">
+        <h3>Python Programming</h3>
+        <p>Author: John Smith</p>
+        <button>View Book</button>
+    </div>
+
+    <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/title/Java%20Programming-M.jpg"
+             alt="Java Book">
+        <h3>Java Programming</h3>
+        <p>Author: James Wilson</p>
+        <button>View Book</button>
+    </div>
+
+    </div>
+
+            <div class="book-card">
+                <img src="https://covers.openlibrary.org/b/title/Java%20Programming-M.jpg"
+                      alt="Java Programming Book">
+                <h3>Java Programming</h3>
+                <p>Author: James Wilson</p>
+                <button>View Book</button>
+            </div>
+
+            <div class="book-card">
+                <img src="https://covers.openlibrary.org/b/title/Database%20Management-M.jpg"
+                       alt="Database Management Book">
+                <h3>Database Management</h3>
+                <p>Author: Robert Brown</p>
+                <button>View Book</button>
+            </div>
+
+        </div>
+    </section>
+    
+    
+<!-- Book Categories Section -->
+<section class="categories" id="categories">
+
+    <h2>Explore Book Categories</h2>
+    <p class="category-description">
+        Choose your favourite subject and explore books.
+    </p>
+
+    <div class="category-container">
+
+        <div class="category-card">
+            <div class="category-icon">💻</div>
+            <h3>Programming</h3>
+            <p>Python, Java, C, C++</p>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">🌐</div>
+            <h3>Web Technology</h3>
+            <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">🗄️</div>
+            <h3>Database</h3>
+            <p>SQL, DBMS, MongoDB</p>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">🤖</div>
+            <h3>Artificial Intelligence</h3>
+            <p>AI, Machine Learning, Deep Learning</p>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">🔒</div>
+            <h3>Cyber Security</h3>
+            <p>Cryptography, Network Security</p>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">📚</div>
+            <h3>Computer Science</h3>
+            <p>Operating Systems, Data Structures</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Member Login and Registration -->
+
+<section class="account-section" id="account">
+
+    <h2>Member Login & Registration</h2>
+    <p class="account-description">
+        Join ReadHub and explore your favourite books.
+    </p>
+
+    <div class="account-container">
+
+        <!-- Login Form -->
+        <div class="account-card">
+
+            <h3>Member Login</h3>
+
+            <form id="loginForm">
+
+                <input type="email"
+                       id="loginEmail"
+                       placeholder="Enter Email"
+                       required>
+
+                <input type="password"
+                       id="loginPassword"
+                       placeholder="Enter Password"
+                       required>
+
+                <button type="submit">Login</button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+        </div>
+
+        <!-- Registration Form -->
+        <div class="account-card">
+
+            <h3>New Member Registration</h3>
+
+            <form id="registerForm">
+
+                <input type="text"
+                       id="registerName"
+                       placeholder="Enter Full Name"
+                       required>
+
+                <input type="email"
+                       id="registerEmail"
+                       placeholder="Enter Email"
+                       required>
+
+                <input type="password"
+                       id="registerPassword"
+                       placeholder="Create Password"
+                       required minlength="6">
+
+                <input type="password"
+                       id="confirmPassword"
+                       placeholder="Confirm Password"
+                       required minlength="6">
+
+                <button type="submit">Register</button>
+
+                <p id="registerMessage"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<div class="book-container">
+
+    <!-- Book 1 -->
+    <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/title/Python%20Programming-M.jpg"
+             alt="Python Book">
+
+        <h3>Python Programming</h3>
+        <p>Author: John Smith</p>
+
+        <button onclick="showBookDetails('python')">
+            View Details
+        </button>
+    </div>
+
+    <!-- Book 2 -->
+    <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/title/Web%20Design-M.jpg"
+             alt="Web Design Book">
+
+        <h3>Web Design</h3>
+        <p>Author: David Miller</p>
+
+        <button onclick="showBookDetails('web')">
+            View Details
+        </button>
+    </div>
+
+    <!-- Book 3 -->
+    <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/title/Java%20Programming-M.jpg"
+             alt="Java Book">
+
+        <h3>Java Programming</h3>
+        <p>Author: James Wilson</p>
+
+        <button onclick="showBookDetails('java')">
+            View Details
+        </button>
+    </div>
+
+    <!-- Book 4 -->
+    <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/title/Database%20Management-M.jpg"
+             alt="Database Book">
+
+        <h3>Database Management</h3>
+        <p>Author: Robert Brown</p>
+
+        <button onclick="showBookDetails('database')">
+            View Details
+        </button>
+    </div>
+
+</div>
+
+
+
+<!-- Book Details Section -->
+
+<section class="book-details" id="bookDetails">
+
+    <h2>Book Details & Availability</h2>
+
+    <div class="details-card">
+
+        <h3 id="detailTitle">Select a Book</h3>
+
+        <p id="detailAuthor">Author: -</p>
+
+        <p id="detailCategory">Category: -</p>
+
+        <p id="detailDescription">
+            Click View Details to see book information.
+        </p>
+
+        <p>
+            Availability:
+            <span id="detailAvailability">-</span>
+        </p>
+
+    </div>
+
+</section>
+
+ <!-- Login Section -->
+    <section id="login" class="login">
+        <h2>Member Login</h2>
+
+        <form>
+            <input type="email" placeholder="Enter Email" required>
+            <input type="password" placeholder="Enter Password" required>
+            <button type="submit">Login</button>
+        </form>
+    </section>
+
+
+    <!-- Contact Section -->
+     
+
+
+    <!-- Footer Section -->
+    <footer>
+        <p>© 2026 ReadHub Library. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
